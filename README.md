@@ -1,5 +1,11 @@
 # Rolecall
 
+[![test](https://github.com/Ooolaa/rolecall/actions/workflows/test.yml/badge.svg)](https://github.com/Ooolaa/rolecall/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+![Claude Code](https://img.shields.io/badge/Claude_Code-supported-D97757)
+![Codex](https://img.shields.io/badge/Codex-supported-black)
+![Cursor](https://img.shields.io/badge/Cursor-supported-black)
+
 Nine well-known agent rule sets, turned into a team of ten coding roles (five engineers, two security specialists and three designers) that discuss a task, challenge each other, and build it together.
 
 _Formerly `claude-dev-team`; the old URL redirects here._
